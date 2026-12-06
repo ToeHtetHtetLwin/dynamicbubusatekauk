@@ -575,8 +575,8 @@
   },
   {
     "id": "24",
-    "yesButtonLabel": "Yes",
-    "noButtonLabel": "NO",
+    "yesButtonLabel": "NO",
+    "noButtonLabel": "Yes",
     "initialText": "ပြန်ချစ်ပါလားဟင်?💔",
     "successText": "အရမ်းချစ်တယ်နော် ကိုတို့ ချစ်သူတေဖစ်သွားပြီလမ်းခွဲမရဘူးနော် ကိုကမင်းအပိုင်ဖစ်သလိုမင်းကလဲကို့အပိုင်ဖစ်ပေးနော်❤️",
     "initialGif": "gif/pleasee.webp",
