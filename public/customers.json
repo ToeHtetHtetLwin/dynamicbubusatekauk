@@ -531,7 +531,6 @@
       "Just say မဆိုးဘူး🥺"
     ],
     "gifs": [
-      
       "gif/gif2.gif",
       "gif/eat.gif",
       "gif/crying.gif",
@@ -572,6 +571,33 @@
       "gif/pl3.webp",
       "gif/gif5.webp",
       "gif/pl2.gif"
+    ]
+  },
+  {
+    "id": "24",
+    "yesButtonLabel": "Yes",
+    "noButtonLabel": "NO",
+    "initialText": "ပြန်ချစ်ပါလားဟင်?💔",
+    "successText": "အရမ်းချစ်တယ်နော် ကိုတို့ ချစ်သူတေဖစ်သွားပြီလမ်းခွဲမရဘူးနော် ကိုကမင်းအပိုင်ဖစ်သလိုမင်းကလဲကို့အပိုင်ဖစ်ပေးနော်❤️",
+    "initialGif": "gif/pleasee.webp",
+    "successGif": "gif/love1.gif",
+    "sadTexts": [
+      "ပြန်ချစ်ပါလွမ်းရယ်🥺",
+      "ပြန်ချစ်ရင် စာအုပ်တေ၀ယ်ပေးမှာ💔",
+      "လူကိုလည်းအပိုင်ရမှာ😭",
+      "လက်ခံလိုက်ပါ",
+      "မငြင်းပါနဲ့",
+      "ငို​တော့မယ်",
+      "Just say Yes🥺"
+    ],
+    "gifs": [
+      "gif/gif2.gif",
+      "book.webp",
+      "gif/food.webp",
+      "gif/hehe.gif",
+      "gif/gif3.gif",
+      "gif/gif4.webp",
+      "gif/gif5.webp"
     ]
   }
 ]
