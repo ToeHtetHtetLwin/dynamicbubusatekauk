@@ -164,7 +164,7 @@ export class LoveeMeComponent implements OnInit, AfterViewInit, OnDestroy {
     });
   }
 
- onYesAction(event: any): void {
+  onYesAction(event: any): void {
     if (this.isAccepted || this.sadTexts.length === 0) return;
 
     this.clickCount++;
@@ -228,7 +228,7 @@ export class LoveeMeComponent implements OnInit, AfterViewInit, OnDestroy {
     gsap.set('.no-btn', { scale: 1, x: 0, y: 0 });
 
     gsap.to('.main-card', {
-      scale: 1.05,
+      scale: 1.03,
       duration: 0.5,
       ease: 'power2.out'
     });
