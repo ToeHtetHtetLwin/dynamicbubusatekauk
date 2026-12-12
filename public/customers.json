@@ -599,5 +599,30 @@
       "gif/gif4.webp",
       "gif/gif5.webp"
     ]
+  },
+   {
+    "id": "25",
+    "initialText": "အမညီမကိုမချေပါနဲ့နော်? 💔",
+     "yesButtonLabel": "​ချေမယ်",
+    "noButtonLabel": "မ​ချေဘူး",
+    "successText": "အမစ‌သဘောကျတဲ့အမကိုညီမသိပ်အားကျတယ်🥺",
+    "initialGif": "gif/pleasee.webp",
+    "successGif": "gif/hb.webp",
+    "sadTexts": [
+      "ဒီလိုမျိုးမလုပ်ပါနဲ့🥺",
+      "ညီမကိုစာပြန်ပါ💔",
+      "​နာကျင်ရပါတယ်😭",
+      "Don't make me cry💔",
+      "Please 🥺",
+      "Just Say မ​ချေဘူး🥺..."
+    ],
+    "gifs": [
+      "cute.webp",
+      "b1.webp",
+      "b2.gif",
+      "ss.gif",
+      "b5.gif",
+      "gif/pl2.gif"
+    ]
   }
 ]
